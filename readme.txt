@@ -1,12 +1,12 @@
-﻿=== Superfast Mailgun for the Newsletter plugin ===
+=== Superfast Mailgun for the Newsletter plugin ===
 Plugin Name: Superfast Mailgun for the Newsletter plugin
 Plugin URI: https://howfrankdidit.com/superfast-newsletters-with-mailgun
-Contributors: franciscus, freemius
+Contributors: franciscus
 Tags: newsletter,mailgun,add-on
 Requires at least: 4.6
-Tested up to: 6.9
+Tested up to: 7.1.4
 Requires PHP: 7.3
-Stable tag: 1.4.1
+Stable tag: 2.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -17,33 +17,28 @@ The Superfast Mailgun add-on for the <a href="https://wordpress.org/plugins/news
 
 For 10,000 subscribers, that’s 10 API calls instead of 10,000 calls. Quite a difference. It will take a lot less time to send out your newsletter.
 
-* Sends newsletters to up to 1,200 subscribers per hour.  
+NEW: This free plugin now has the full functionality of the Pro version: 
+
+* Sends newsletters to up to 120,000 subscribers per hour.  
 
 * Polls Mailgun for “bounces” and updates your mailing list accordingly.
 
-* Support by email or through the forum on wordpress.org
+* Support through the forum on wordpress.org
+
+* Integrated Open/Click statistics (Requires the Newsletter Reports and Retargeting add-on)
+
+* Selectable polling frequency
+
+* Transactional emails (e.g. Welcome email, subscription confirmation) can use the same or a different route as newsletters, e.g. using a different domain
 
 Note:
 Filters 'newsletter_message_html', 'newsletter_message_text', 'newsletter_message_subject' and 'newsletter_message' are called only once per email, and receive a null $user parameter. This is because Mailgun takes care of replacing user-specific tags in the email.
 Note that the Newsletter plugin has deprecated filters 'newsletter_message_html', 'newsletter_message_text' and 'newsletter_message_subject' in favour of 'newsletter_message'.When they are removed, this addon will stop using them as well.
 
-== Pro version ==
-For mailing lists with more than 1,000 subscribers, get the <a href="http://howfrankdidit.com/superfast-newsletters-with-mailgun">Pro version</a>!
 
-* Sends up to 120,000 emails / hour
-
-* Integrated Open/Click statistics (Requires the Newsletter Statistics add-on)
-
-* Selectable polling frequency
-
-* Transactional emails (e.g. Welcome email, subscription confirmation) can use a different route, e.g. using a different domain
-
-* Priority email support 
- 
-You can easily upgrade from within your WordPress dashboard.
 
 == Installation ==
-This add-on will only work if you have The Newsletter Plugin installed (version 7.8.0 or higher).
+This add-on will only work if you have The Newsletter Plugin installed (version 9.3.2 or higher).
 
 To use the Superfast Mailgun add-on, just install it like any other plugin. 
 
@@ -53,6 +48,10 @@ To use the Superfast Mailgun add-on, just install it like any other plugin.
 3. Polling Settings
 
 == Changelog ==
+
+= Version 2.0.0 =
+* Made compatible with The Newsletter Plugin 9.3.2 and up
+* The free version now has all the features of the Pro version; there is no longer a paid version. 
 
 = Version 1.4.1 =
 * Removed obsolete files 
